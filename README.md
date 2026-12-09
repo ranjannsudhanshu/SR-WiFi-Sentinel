@@ -127,6 +127,12 @@ If your local project uses a different startup file, use the entry point configu
 
 The goal of SR-WiFi-Sentinel is to make basic Wi-Fi security indicators easier to understand through a simple desktop interface. It is an educational cybersecurity project intended to support awareness, not replace professional security testing.
 
+## Automated quality checks
+
+GitHub Actions runs a Python syntax check on pushes and pull requests. The CI check does not replace testing on a Windows machine with a supported Wi-Fi adapter; validate hardware-dependent scanning behavior locally.
+
+Dependabot is configured to check Python dependencies weekly.
+
 ## 🔮 Future Improvements
 
 - More detailed scan reports
