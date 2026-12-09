@@ -1,3 +1,5 @@
+[![CI](https://github.com/ranjannsudhanshu/SR-WiFi-Sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-WiFi-Sentinel/actions/workflows/ci.yml)
+
 # 🛡️ SR-WiFi-Sentinel
 
 ### Wi-Fi Security Scanner & Risk Monitoring Dashboard
