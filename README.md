@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/SR%20CYBERLABS-NETWORK%20SECURITY-0f172a?style=for-the-badge&logo=wifi&logoColor=22d3ee" alt="SR CyberLabs — Network Security" />
-</p>
-<p align="center"><strong>Wi-Fi Security Scanner · Risk Monitoring · Windows Desktop</strong></p>
-
 [![CI](https://github.com/ranjannsudhanshu/SR-WiFi-Sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-WiFi-Sentinel/actions/workflows/ci.yml)
 
 # 🛡️ SR-WiFi-Sentinel
