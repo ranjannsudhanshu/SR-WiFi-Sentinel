@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/SR%20CYBERLABS-NETWORK%20SECURITY-0f172a?style=for-the-badge&logo=wifi&logoColor=22d3ee" alt="SR CyberLabs — Network Security" />
+</p>
+<p align="center"><strong>Wi-Fi Security Scanner · Risk Monitoring · Windows Desktop</strong></p>
+
 [![CI](https://github.com/ranjannsudhanshu/SR-WiFi-Sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-WiFi-Sentinel/actions/workflows/ci.yml)
 
 # 🛡️ SR-WiFi-Sentinel
@@ -106,7 +111,7 @@ python main.py
 
 If your local project uses a different startup file, use the entry point configured in that version.
 
-## 🖥️ How to Use
+## Local Launch Information\n\nSR-WiFi-Sentinel is a **Windows desktop GUI application**, not a web server. It opens as a desktop window, so there is no browser URL such as `http://localhost`. Launch it locally with `python main.py` after installing its dependencies.\n\n## 🖥️ How to Use
 
 1. Launch the desktop application.
 2. Open the Wi-Fi scanner or dashboard section.
